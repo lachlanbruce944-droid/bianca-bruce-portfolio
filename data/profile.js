@@ -61,5 +61,5 @@ window.PORTFOLIO = {
       "image": "assets/studio.jpg"
     }
   ],
-  "walkthrough": "assets/design-process.mp4"
+  "walkthrough": ""
 };
