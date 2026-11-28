@@ -34,3 +34,12 @@ for (const job of profile.experience) {const row=document.createElement('article
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}),{threshold:0.08});
 if(!reduced.matches) document.querySelectorAll('.timeline-row').forEach(row=>{row.classList.add('reveal');observer.observe(row);});
+
+const menuToggle=document.querySelector('.menu-toggle');
+const mainNav=document.querySelector('#main-nav');
+function closeMenu(){menuToggle.setAttribute('aria-expanded','false');mainNav.classList.remove('is-open');}
+menuToggle.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')!=='true';menuToggle.setAttribute('aria-expanded',String(open));mainNav.classList.toggle('is-open',open);});
+mainNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menuToggle.getAttribute('aria-expanded')==='true'){closeMenu();menuToggle.focus();}});
+document.addEventListener('click',e=>{if(!e.target.closest('header'))closeMenu();});
+window.matchMedia('(min-width: 751px)').addEventListener('change',closeMenu);
