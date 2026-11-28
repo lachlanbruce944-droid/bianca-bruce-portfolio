@@ -18,6 +18,7 @@ header{position:relative;gap:24px;flex-wrap:nowrap}header .brand{flex-shrink:0}#
 @media(max-width:950px){header .brand span{display:none}}
 @media(max-width:750px){header{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:12px 6%;gap:0 12px;flex-direction:initial}header .brand{font-size:21px}.menu-toggle{display:flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:24px;background:transparent;color:var(--ink);font-size:14px}.menu-icon{width:16px;height:10px;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor}.menu-toggle[aria-expanded=true] .menu-icon{height:0;border-bottom:0;transform:rotate(-45deg)}#main-nav{display:none;grid-column:1/-1;width:100%;padding:12px 0 4px;margin-top:12px;border-top:1px solid var(--line);grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}#main-nav.is-open{display:grid}#main-nav a{min-height:44px;padding:8px 12px;border-radius:6px;font-size:16px;white-space:normal;overflow-wrap:anywhere}#main-nav a:hover{background:#e9ede7}#main-nav a:last-child{grid-column:1/-1}}
 
-/* Six capabilities in two rows; swipe each row on narrow screens. */
-.capability-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,auto);grid-auto-flow:row}
-@media(max-width:600px){.capability-grid{grid-template-columns:repeat(3,minmax(240px,80%));grid-template-rows:repeat(2,auto);grid-auto-flow:column;overflow-x:auto;gap:24px 18px;padding-bottom:16px;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}.capability-grid article{scroll-snap-align:start}}
+/* Two columns of capabilities, contained within the screen. */
+.capability-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-flow:row;overflow:visible;gap:28px}
+.capability-grid article{min-width:0}
+@media(max-width:600px){.capability-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px;padding-bottom:0;scroll-snap-type:none}.capability-grid h3{font-size:18px;letter-spacing:-.3px;overflow-wrap:anywhere}.capability-grid p{font-size:16px;line-height:1.5;overflow-wrap:anywhere}}
