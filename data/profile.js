@@ -1,8 +1,8 @@
-// Transcribed from user-supplied LinkedIn screenshots, 29 November 2026.
+// Profile based on user-supplied LinkedIn screenshots; capability areas supplied by the user.
 window.PORTFOLIO = {
   "name": "Bianca Bruce",
   "linkedin": "https://www.linkedin.com/in/bianca-bruce-b94019112",
-  "bio": "Bianca brings an industrial design foundation to strategy and operations. Her experience spans consulting, customer experience, financial services, marketing and product research — connecting human needs with practical business outcomes.",
+  "bio": "Bianca Bruce is a strategy and operations professional with a background in industrial design. Her consulting experience at KPMG Australia spans customer experience, business analysis and operational improvement, alongside an operations secondment at CommSec. She combines analytical thinking with a human-centred design approach to communicate complex ideas, support change and build organisational capability.",
   "experience": [
     {
       "dates": "Jul 2026 – Present",
